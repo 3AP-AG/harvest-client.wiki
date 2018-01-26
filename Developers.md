@@ -9,17 +9,18 @@ https://github.com/spring-projects/spring-framework/wiki/Code-Style
 
 ## Intellij Settings
 
- -> list of feedback about all compiler errors
-You can configure IDEA (Setting | Compiler | Java compiler) to use eclipse compiler (ecj batch compiler) with the option "Proceed on errors". Combined with "automatic make" feature it will report all compilation errors found in the project.
+#### list of feedback about all compiler errors
+
+> You can configure IDEA (Setting | Compiler | Java compiler) to use eclipse compiler (ecj batch compiler) with the option "Proceed on errors". Combined with "automatic make" feature it will report all compilation errors found in the project.
 
 
--> import eclise formatter settings
+#### import eclise formatter settings
 
 This is just to generate code that already looks very similar to the end result
 
-IntelliJ IDEA is capable of importing code formatter settings from Eclipse without the use of any plugins. All you need to do is export settings from Eclipse: go to Eclipse’s Preferences → Java → Code Style→ Formatter and export the settings to an XML file via the Export All button. Then open IntelliJ IDEA Settings → Code Style → Java, click Manage, and import that XML file by simply clicking Import. Here is some more info on formatter capabilities: 
+> IntelliJ IDEA is capable of importing code formatter settings from Eclipse without the use of any plugins. All you need to do is export settings from Eclipse: go to Eclipse’s Preferences → Java → Code Style→ Formatter and export the settings to an XML file via the Export All button. Then open IntelliJ IDEA Settings → Code Style → Java, click Manage, and import that XML file by simply clicking Import. Here is some more info on formatter capabilities: 
 
--> use eclipse formatter algorithm
+#### use eclipse formatter algorithm
 This really makes the code uniform
 
 Follow these instructions 
@@ -29,16 +30,10 @@ Then setup using eclipseFormatter.xml and eclipse.importorder
 
 ## Eclipse Settings
 
-git clone
-
-Install Gradle Buildship plugin
-
-
-File -> Import... -> Existing Gradle Project
-
-
-- import EclipseFormatter.xml under Formatter for the current project
-- import eclipse.importorder under Import order? 
+* Install Gradle Buildship plugin
+* File -> Import... -> Existing Gradle Project -> use existing Gradle wrapper
+* import EclipseFormatter.xml under Formatter for the current project
+* import eclipse.importorder under Import order? 
 
 ## Infrastructure
 
