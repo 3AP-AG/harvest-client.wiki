@@ -1,3 +1,6 @@
+## Git model
+We use the [git flow](http://nvie.com/posts/a-successful-git-branching-model/) model of development. Most git GUI tool have integrated support for this (e.g. SmartGit, SourceTree)
+
 ## Code style
 
 This project follows https://google.github.io/styleguide/javaguide.html with the following exceptions:
