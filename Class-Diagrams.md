@@ -14,3 +14,13 @@ If you further hide the *Assignment classes for a moment, you get this more read
 
 [[https://github.com/3AP-AG/harvest-client/blob/develop/design/img/rest_diagram_unflat_simple.png]]
 
+# harvest-client Diagrams
+
+## Api classes
+
+[[https://github.com/3AP-AG/harvest-client/blob/develop/design/img/api_service.png]]
+
+## Exceptions
+
+[[https://github.com/3AP-AG/harvest-client/blob/develop/design/img/exceptions.png]]
+
