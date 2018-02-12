@@ -10,6 +10,10 @@ This project follows https://google.github.io/styleguide/javaguide.html with the
 Imports from here 
 https://github.com/spring-projects/spring-framework/wiki/Code-Style
 
+## Annotation Processing
+
+Follow the setup at http://immutables.github.io/apt.html
+
 ## Intellij Settings
 
 #### list of feedback about all compiler errors
