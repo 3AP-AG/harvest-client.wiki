@@ -12,8 +12,9 @@ https://github.com/spring-projects/spring-framework/wiki/Code-Style
 
 ## Annotation Processing
 
-Follow the setup at http://immutables.github.io/apt.html but use the paths /generated and /generated_tests
-In Intellij you will need to mark the generated sources manually
+Follow the setup at http://immutables.github.io/apt.html but use the paths `/generated` and `/generated_tests`.
+
+In Intellij you will need to mark the generated sources manually: right click on each of the folders, `Mark directory as -> Generated Sources Root`
 ## Intellij Settings
 
 #### list of feedback about all compiler errors
